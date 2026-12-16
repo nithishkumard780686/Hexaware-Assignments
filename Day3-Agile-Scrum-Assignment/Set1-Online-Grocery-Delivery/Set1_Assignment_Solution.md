@@ -58,18 +58,18 @@
 
 | ID | I | N | V | E | S | T | Status & Notes |
 |---|---|---|---|---|---|---|---|
-| **US-01** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-02** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-03** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-04** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-05** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-06** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-07** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-08** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | **FAIL (Too Large / Not Small or Estimable):** Bundles 3 distinct payment integrations (Card, UPI, Cash on Delivery) into one story. |
-| **US-09** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-10** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-11** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Pass |
-| **US-12** | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | **FAIL (Too Large & Vague):** Combines delivery rating with refund/missing-item dispute workflow; "resolve issues" is not clearly testable. |
+| **US-01** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-02** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-03** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-04** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-05** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-06** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-07** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-08** | Pass | Pass | Fail | Fail | Fail | Fail | **FAIL (Too Large / Not Small or Estimable):** Bundles 3 distinct payment integrations (Card, UPI, Cash on Delivery) into one story. |
+| **US-09** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-10** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-11** | Pass | Pass | Pass | Pass | Pass | Pass | Pass |
+| **US-12** | Pass | Pass | Pass | Fail | Fail | Fail | **FAIL (Too Large & Vague):** Combines delivery rating with refund/missing-item dispute workflow; "resolve issues" is not clearly testable. |
 
 ### Rewritten Stories (Fixing Failed INVEST Stories)
 
