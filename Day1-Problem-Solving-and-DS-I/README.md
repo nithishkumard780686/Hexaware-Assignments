@@ -2,13 +2,17 @@
 
 ## Set 1 – Retail Order Desk
 - **Source Code:** [set1_retail_order_desk.py](./Set1-Retail-Order-Desk/set1_retail_order_desk.py)
-- **Dataset:** `Set1-Retail-Order-Desk/orders.csv` (50,000 generated order records)
-- **Console Output, Trace & Complexity Note:** [Set1_Complexity_and_Rationale.md](./Set1-Retail-Order-Desk/Set1_Complexity_and_Rationale.md)
+- **Dataset:** [orders.csv](./Set1-Retail-Order-Desk/orders.csv) (50,000 records)
+- **Console Output:** [console_output.txt](./Set1-Retail-Order-Desk/console_output.txt)
+- **Complexity & Rationale Note:** [complexity_and_rationale.md](./Set1-Retail-Order-Desk/complexity_and_rationale.md)
 
 ## Set 2 – Retail Banking Transaction Review
-- **Source Code:** [set2_retail_banking.py](./Set2-Retail-Banking-Transaction-Review/set2_retail_banking.py)
-- **Sample Output & Complexity Table:** [Set2_Complexity_Table_and_Output.md](./Set2-Retail-Banking-Transaction-Review/Set2_Complexity_Table_and_Output.md)
+- **Working Code:** [set2_retail_banking.py](./Set2-Retail-Banking-Transaction-Review/set2_retail_banking.py)
+- **Sample Input / Output:** [sample_input_output.txt](./Set2-Retail-Banking-Transaction-Review/sample_input_output.txt)
+- **Complexity Table & Justification:** [complexity_table.md](./Set2-Retail-Banking-Transaction-Review/complexity_table.md)
 
 ## Set 3 – Hospital Appointment Desk
-- **Source Code:** [set3_hospital_desk.py](./Set3-Hospital-Appointment-Desk/set3_hospital_desk.py)
-- **Trace, Output & Complexity Note:** [Set3_Trace_and_Complexity_Note.md](./Set3-Hospital-Appointment-Desk/Set3_Trace_and_Complexity_Note.md)
+- **Code with Test Data:** [set3_hospital_desk.py](./Set3-Hospital-Appointment-Desk/set3_hospital_desk.py)
+- **Console Output:** [console_output.txt](./Set3-Hospital-Appointment-Desk/console_output.txt)
+- **Sorting Trace:** [sorting_trace.md](./Set3-Hospital-Appointment-Desk/sorting_trace.md)
+- **Complexity & Data-Structure Note:** [complexity_and_choice_note.md](./Set3-Hospital-Appointment-Desk/complexity_and_choice_note.md)

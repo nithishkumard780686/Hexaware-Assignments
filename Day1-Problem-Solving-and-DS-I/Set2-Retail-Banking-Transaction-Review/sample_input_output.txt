@@ -1,0 +1,20 @@
+=== Task 1: Binary vs Linear Search Comparisons (100,000 IDs) ===
+Binary Search comparisons -> Best: 1, Average: 15.7, Worst: 16
+Linear Search comparisons -> Best: 1, Average: 45987.1, Worst: 100000
+
+=== Task 2: Stable Sorting (Same Timestamp Preservation) ===
+Insertion Sort order (tx_id, seq_order): [(102, 2), (101, 1), (103, 3), (104, 4)]
+Merge Sort order     (tx_id, seq_order): [(102, 2), (101, 1), (103, 3), (104, 4)]
+Notice Salary Credit (101) stays before Rent Debit (103) and Utility Bill (104) at 10:30:00.
+
+=== Task 3: Duplicate Postings Within 60 Seconds ===
+Duplicate alert: tx 201 & tx 202 (ACC-9, CoffeeShop, 5.5)
+
+=== Task 4: Manual-Review Queue & Reverse-Adjustment Stack ===
+Next to review (FIFO): TX-201 (Flagged)
+Reverse last adjustment (LIFO): Adj #2: -15.00 chargeback
+
+=== Task 5: Divide-and-Conquer Min/Max vs Brute-Force (50,000 amounts) ===
+Min: 2.97, Max: 49999.13
+Divide & Conquer -> 82766 comparisons (4.21 ms)
+Brute-Force Scan -> 99998 comparisons (0.96 ms)
